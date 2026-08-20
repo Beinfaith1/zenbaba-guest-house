@@ -1,0 +1,85 @@
+/* ==========================================================================
+   Zenbaba Guest House — Keyframes & Motion Classes
+   Version 2 Refinement: Reliable, performant, and screenshot-safe
+   ========================================================================== */
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes floatSubtle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: floatSubtle 4s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spinSlow 20s linear infinite;
+}
+
+/* Base Reveal States: Default to visible for screenshot/print resilience */
+.reveal-fade-up,
+.reveal-fade-in,
+.reveal-scale-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Reduced Motion Preferences Override */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-pulse-glow,
+  .animate-float,
+  .animate-spin-slow {
+    animation: none !important;
+  }
+}
+
+/* Print & Screen Capture Resilience */
+@media print {
+  *, *::before, *::after {
+    opacity: 1 !important;
+    transform: none !important;
+    visibility: visible !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  .site-header {
+    position: static !important;
+  }
+  .modal-overlay {
+    display: none !important;
+  }
+}

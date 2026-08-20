@@ -1,0 +1,79 @@
+/* ==========================================================================
+   Zenbaba Guest House — Design Tokens & Variables
+   Aesthetic: Warm Editorial Luxury, Sand & Charcoal, Ethiopian Earth Accents
+   ========================================================================== */
+
+:root {
+  /* Color Palette */
+  --bg-primary: #FAF8F5;          /* Warm Ivory / Off-White */
+  --bg-secondary: #F3EFE9;        /* Soft Sand Stone */
+  --bg-tertiary: #E8E2D7;         /* Warm Linen Clay */
+  --bg-card: #FFFFFF;
+  --bg-card-muted: #F7F4EE;
+  
+  --bg-dark: #141312;             /* Deep Charcoal Obsidian */
+  --bg-dark-secondary: #1E1C1A;   /* Soft Charcoal */
+  --bg-dark-card: #252320;        /* Elevated Dark Card */
+  
+  --text-primary: #1C1A18;        /* Deep Charcoal Ink */
+  --text-secondary: #5E5852;      /* Muted Warm Slate */
+  --text-muted: #8C847A;          /* Warm Ash Grey */
+  --text-light: #FAF8F5;          /* Crisp Ivory Text on Dark */
+  --text-light-muted: #B8B0A5;    /* Sand Muted Text on Dark */
+
+  /* Accent & Heritage Warmth */
+  --accent-ochre: #C48043;        /* Warm Ethiopian Terracotta / Amber Ochre */
+  --accent-ochre-light: #E09E63;
+  --accent-ochre-dim: rgba(196, 128, 67, 0.12);
+  --accent-gold: #D4A373;
+  --accent-green: #2E5A44;        /* Highland Eucalyptus Forest */
+  
+  /* Borders & Dividers */
+  --border-light: rgba(28, 26, 24, 0.08);
+  --border-medium: rgba(28, 26, 24, 0.14);
+  --border-dark: rgba(250, 248, 245, 0.12);
+  --border-ochre: rgba(196, 128, 67, 0.35);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* Type Scale */
+  --text-hero: clamp(2.5rem, 5.5vw, 5.5rem);
+  --text-display: clamp(2rem, 3.8vw, 3.5rem);
+  --text-h1: clamp(1.75rem, 3vw, 2.75rem);
+  --text-h2: clamp(1.35rem, 2.2vw, 1.85rem);
+  --text-h3: clamp(1.1rem, 1.5vw, 1.35rem);
+  --text-body: clamp(0.95rem, 1vw, 1.075rem);
+  --text-small: 0.875rem;
+  --text-tiny: 0.75rem;
+
+  /* Spacing */
+  --section-padding-y: clamp(4.5rem, 8vw, 8rem);
+  --container-max-w: 1320px;
+  --container-narrow-w: 980px;
+  --gutter: clamp(1.25rem, 3vw, 3rem);
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Shadows & Glassmorphism */
+  --shadow-subtle: 0 4px 18px rgba(0, 0, 0, 0.03);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.05);
+  --shadow-elevated: 0 20px 50px rgba(0, 0, 0, 0.12);
+  --glass-bg: rgba(250, 248, 245, 0.88);
+  --glass-border: rgba(255, 255, 255, 0.5);
+  --glass-dark-bg: rgba(20, 19, 18, 0.85);
+  --glass-dark-border: rgba(255, 255, 255, 0.08);
+
+  /* Transitions */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-smooth: cubic-bezier(0.65, 0, 0.35, 1);
+  --transition-fast: 0.2s var(--ease-out-expo);
+  --transition-normal: 0.35s var(--ease-out-expo);
+  --transition-slow: 0.6s var(--ease-out-expo);
+}
